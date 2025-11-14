@@ -2,7 +2,7 @@
   <div>
     <div class="container" :style='{"minHeight":"100vh","padding":"100px  180px  0 0","alignItems":"center","background":"url(http://codegen.caihongy.cn/20240127/c69581b3923448a1bec896fd2013b84c.png) no-repeat","display":"flex","width":"100%","backgroundSize":"cover","justifyContent":"flex-end"}'>
       <el-form :style='{"padding":"40px 20px 20px","boxShadow":"0 1px 20px rgba( 255,  255, 255, .8)","margin":"0","borderRadius":"4px","background":"#fff","width":"400px","height":"auto"}'>
-        <div v-if="true" :style='{"width":"100%","margin":"0 0 10px 0","lineHeight":"44px","fontSize":"20px","color":"#374254","textAlign":"center"}' class="title-container">企业智能人才管理系统登录</div>
+        <div v-if="true" :style='{"width":"100%","margin":"0 0 10px 0","lineHeight":"44px","fontSize":"20px","color":"#374254","textAlign":"center"}' class="title-container">企业智能人才管理系统登录1</div>
         <div v-if="loginType==1" class="list-item" :style='{"width":"80%","margin":"0 auto 10px","alignItems":"center","flexWrap":"wrap","display":"flex"}'>
           <div v-if="true" class="lable" :style='{"width":"64px","lineHeight":"44px","fontSize":"14px","color":" #374254","fontWeight":"600"}'>用户名：</div>
           <input :style='{"border":"1px solid rgba(167, 180, 201,.3) ","padding":"0 10px","color":" #a7b4c9 ","outlineOffset":"4px","width":"100%","fontSize":"14px","height":"44px"}' placeholder="请输入用户名" name="username" type="text" v-model="rulesForm.username">

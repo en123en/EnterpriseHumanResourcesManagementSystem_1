@@ -9,7 +9,7 @@ const base = {
     },
     getProjectName(){
         return {
-            projectName: "企业人事管理系统"
+            projectName: "企业智能人才管理系统"
         } 
     }
 }

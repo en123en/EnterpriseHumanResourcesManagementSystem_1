@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "dev": "vue-cli-service dev",
     "serve": "vue-cli-service serve",
     "build": "vue-cli-service build",
 "svgo": "svgo -f src/icons/svg --config=src/icons/svgo.yml",

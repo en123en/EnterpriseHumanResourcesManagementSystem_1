@@ -11,7 +11,7 @@ import java.net.URI;
 public class BrowserAutoOpener implements ApplicationRunner {
 
     // 系统首页的访问地址（根据你的 context path 和端口修改）
-    private static final String HOME_PAGE_URL = "http://localhost:8080/EHRMS/admin/dist/index.html#/login";
+    private static final String HOME_PAGE_URL = "http://localhost:8080/EHRMS/dist/index.html#/login";
 
     @Override
     public void run(ApplicationArguments args) throws Exception {
